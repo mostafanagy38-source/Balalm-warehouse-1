@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "app.netlify.enchanting_cassata_5e90a1.twa",
-        "sha256_cert_fingerprints": ["85:B6:45:75:13:84:54:E5:91:32:CA:91:CE:84:B8:1C:65:5B:3F:F2:52:89:71:CC:D6:CC:38:79:00:93:A8:E2"]
-      }
-    }]
